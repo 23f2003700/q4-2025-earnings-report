@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 2025 Earnings Report - Financial Institution</title>
+    
+    <!-- RevealJS Core CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/black.css">
+    
+    <!-- Syntax Highlighting -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            
+            <!-- Title Slide -->
+            <section data-background-gradient="linear-gradient(to bottom, #1e3a8a, #3b82f6)">
+                <h1>Q4 2025 Earnings Report</h1>
+                <h3>Financial Performance & Strategic Insights</h3>
+                <p style="margin-top: 50px;">
+                    <small>Prepared by: Technical Consultant</small><br>
+                    <small>Email: <a href="mailto:23f2003700@ds.study.iitm.ac.in">23f2003700@ds.study.iitm.ac.in</a></small>
+                </p>
+                <aside class="notes">
+                    Welcome to our Q4 2025 earnings presentation. Today we'll cover our financial performance, 
+                    key metrics, and strategic initiatives. Remember to emphasize the strong growth in digital banking.
+                </aside>
+            </section>
+
+            <!-- Executive Summary - Markdown Slide -->
+            <section data-markdown>
+                <textarea data-template>
+                    ## Executive Summary
+                    
+                    ### Key Highlights Q4 2025
+                    
+                    - **Revenue Growth**: 15.2% YoY increase
+                    - **Net Income**: $2.4B (+12% from Q3)
+                    - **Digital Customers**: 5.2M (+18% YoY)
+                    - **Cost Efficiency**: Operating ratio improved to 58%
+                    
+                    ---
+                    
+                    ## Market Position
+                    
+                    Our institution continues to lead in:
+                    
+                    1. Digital transformation initiatives
+                    2. Customer satisfaction scores
+                    3. Risk-adjusted returns
+                    4. Sustainable finance commitments
+                </textarea>
+            </section>
+
+            <!-- Animated Financial Metrics -->
+            <section>
+                <h2>Key Financial Metrics</h2>
+                <div class="metrics-grid">
+                    <div class="metric-card fragment fade-up">
+                        <h3>Revenue</h3>
+                        <p class="metric-value">$8.7B</p>
+                        <p class="metric-change positive">↑ 15.2%</p>
+                    </div>
+                    <div class="metric-card fragment fade-up">
+                        <h3>Net Income</h3>
+                        <p class="metric-value">$2.4B</p>
+                        <p class="metric-change positive">↑ 12.0%</p>
+                    </div>
+                    <div class="metric-card fragment fade-up">
+                        <h3>EPS</h3>
+                        <p class="metric-value">$4.82</p>
+                        <p class="metric-change positive">↑ 10.5%</p>
+                    </div>
+                    <div class="metric-card fragment fade-up">
+                        <h3>ROE</h3>
+                        <p class="metric-value">14.8%</p>
+                        <p class="metric-change positive">↑ 1.2pp</p>
+                    </div>
+                </div>
+                <aside class="notes">
+                    Highlight the strong performance across all key metrics. 
+                    Note that ROE improvement was driven by operational efficiency gains.
+                </aside>
+            </section>
+
+            <!-- Revenue Breakdown with Fragments -->
+            <section>
+                <h2>Revenue Distribution</h2>
+                <ul style="font-size: 0.9em;">
+                    <li class="fragment fade-right">
+                        <strong>Retail Banking:</strong> $3.8B (44%)
+                        <span class="fragment highlight-green">Core growth driver</span>
+                    </li>
+                    <li class="fragment fade-right">
+                        <strong>Corporate Banking:</strong> $2.5B (29%)
+                        <span class="fragment highlight-blue">Stable performance</span>
+                    </li>
+                    <li class="fragment fade-right">
+                        <strong>Investment Services:</strong> $1.6B (18%)
+                        <span class="fragment highlight-yellow">Market-dependent</span>
+                    </li>
+                    <li class="fragment fade-right">
+                        <strong>Digital Products:</strong> $0.8B (9%)
+                        <span class="fragment highlight-green">Fastest growing +45%</span>
+                    </li>
+                </ul>
+                <aside class="notes">
+                    Digital products showing exceptional growth. This is our strategic focus area.
+                    Corporate banking remains stable despite market volatility.
+                </aside>
+            </section>
+
+            <!-- Code Sample: Python Analysis -->
+            <section>
+                <h2>Data Analysis Pipeline</h2>
+                <pre><code class="python" data-line-numbers="1-2|4-6|8-10|12-14">
+import pandas as pd
+import numpy as np
+
+# Load quarterly financial data
+df = pd.read_csv('q4_2025_data.csv')
+df['quarter'] = pd.to_datetime(df['date']).dt.quarter
+
+# Calculate growth metrics
+revenue_growth = df.groupby('quarter')['revenue'].pct_change()
+yoy_growth = df['revenue'].pct_change(periods=4)
+
+# Risk-adjusted returns
+sharpe_ratio = df['returns'].mean() / df['returns'].std()
+roi = (df['net_income'] / df['total_assets']) * 100
+                </code></pre>
+                <aside class="notes">
+                    This is our automated analysis pipeline that processes financial data daily.
+                    The code runs on our cloud infrastructure for real-time insights.
+                </aside>
+            </section>
+
+            <!-- Mathematical Formulas -->
+            <section>
+                <h2>Financial Calculations</h2>
+                <div style="text-align: left; margin: 20px 50px;">
+                    <h3>Return on Equity (ROE)</h3>
+                    <p>\[ROE = \frac{\text{Net Income}}{\text{Shareholders' Equity}} \times 100\]</p>
+                    
+                    <div class="fragment fade-up">
+                        <h3>Earnings Per Share (EPS)</h3>
+                        <p>\[EPS = \frac{\text{Net Income} - \text{Preferred Dividends}}{\text{Weighted Average Shares Outstanding}}\]</p>
+                    </div>
+                    
+                    <div class="fragment fade-up">
+                        <h3>Compound Annual Growth Rate (CAGR)</h3>
+                        <p>\[CAGR = \left(\frac{V_f}{V_i}\right)^{\frac{1}{n}} - 1\]</p>
+                        <p style="font-size: 0.7em; margin-top: 10px;">
+                            where \(V_f\) = Final Value, \(V_i\) = Initial Value, \(n\) = Number of years
+                        </p>
+                    </div>
+                </div>
+                <aside class="notes">
+                    Walk through each formula. Our ROE of 14.8% exceeds industry average of 12.5%.
+                    CAGR over 3 years is 13.2%, demonstrating consistent growth trajectory.
+                </aside>
+            </section>
+
+            <!-- SQL Query Example -->
+            <section>
+                <h2>Customer Analytics Query</h2>
+                <pre><code class="sql" data-line-numbers="1-3|5-7|9-11">
+-- Top performing customer segments
+SELECT 
+    segment_type,
+    COUNT(DISTINCT customer_id) as customers,
+    SUM(revenue) as total_revenue,
+    AVG(lifetime_value) as avg_ltv,
+    SUM(revenue) / COUNT(DISTINCT customer_id) as revenue_per_customer
+FROM customer_analytics
+WHERE quarter = 'Q4_2025'
+GROUP BY segment_type
+ORDER BY total_revenue DESC;
+                </code></pre>
+                <p class="fragment" style="font-size: 0.8em; margin-top: 20px;">
+                    <strong>Result:</strong> Premium segment shows 3x higher LTV than standard customers
+                </p>
+                <aside class="notes">
+                    This query helped us identify that premium customers drive 45% of revenue 
+                    despite being only 15% of our customer base.
+                </aside>
+            </section>
+
+            <!-- Risk Metrics -->
+            <section>
+                <h2>Risk Management</h2>
+                <div class="fragment fade-up">
+                    <h3>Credit Risk Formula</h3>
+                    <p>\[\text{Expected Loss} = PD \times EAD \times LGD\]</p>
+                    <p style="font-size: 0.7em;">
+                        PD = Probability of Default, EAD = Exposure at Default, LGD = Loss Given Default
+                    </p>
+                </div>
+                <div class="fragment fade-up" style="margin-top: 30px;">
+                    <h3>Current Metrics</h3>
+                    <ul style="font-size: 0.85em;">
+                        <li>Non-Performing Loan Ratio: <strong>1.8%</strong> (↓ 0.3pp)</li>
+                        <li>Tier 1 Capital Ratio: <strong>13.2%</strong> (Above regulatory minimum)</li>
+                        <li>Liquidity Coverage Ratio: <strong>142%</strong> (Well capitalized)</li>
+                    </ul>
+                </div>
+                <aside class="notes">
+                    Our risk metrics remain strong. NPL ratio improvement due to better underwriting.
+                    Capital ratios exceed regulatory requirements with comfortable buffer.
+                </aside>
+            </section>
+
+            <!-- JavaScript Code Example -->
+            <section>
+                <h2>Real-time Dashboard Code</h2>
+                <pre><code class="javascript" data-line-numbers="1-3|5-9|11-16">
+// Real-time metric updates
+const ws = new WebSocket('wss://api.bank.com/metrics');
+
+ws.onmessage = (event) => {
+    const data = JSON.parse(event.data);
+    updateMetrics(data);
+    calculateTrends(data);
+    refreshCharts();
+};
+
+function updateMetrics(data) {
+    document.getElementById('revenue').textContent = 
+        `$${(data.revenue / 1e9).toFixed(1)}B`;
+    document.getElementById('growth').textContent = 
+        `${(data.growth * 100).toFixed(1)}%`;
+}
+                </code></pre>
+                <aside class="notes">
+                    Our executive dashboard uses WebSocket for real-time updates.
+                    Metrics refresh every 5 seconds during market hours.
+                </aside>
+            </section>
+
+            <!-- Strategic Initiatives -->
+            <section>
+                <h2>2026 Strategic Initiatives</h2>
+                <div class="r-stack">
+                    <div class="fragment fade-in-then-out">
+                        <h3>🚀 Digital Transformation</h3>
+                        <p>AI-powered customer service platform</p>
+                        <p>Target: 30% operational cost reduction</p>
+                    </div>
+                    <div class="fragment fade-in-then-out">
+                        <h3>🌱 Sustainable Finance</h3>
+                        <p>$10B green financing commitment</p>
+                        <p>Carbon-neutral operations by 2027</p>
+                    </div>
+                    <div class="fragment fade-in-then-out">
+                        <h3>🔒 Cybersecurity Enhancement</h3>
+                        <p>Zero-trust architecture implementation</p>
+                        <p>Investment: $250M over 2 years</p>
+                    </div>
+                    <div class="fragment fade-in">
+                        <h3>🌍 Market Expansion</h3>
+                        <p>Entry into 3 new Southeast Asian markets</p>
+                        <p>Expected revenue contribution: $500M by 2027</p>
+                    </div>
+                </div>
+                <aside class="notes">
+                    These four strategic pillars will drive our growth for the next 3 years.
+                    Board has approved full funding for all initiatives.
+                </aside>
+            </section>
+
+            <!-- Market Outlook -->
+            <section data-background-gradient="linear-gradient(135deg, #667eea 0%, #764ba2 100%)">
+                <h2>Market Outlook 2026</h2>
+                <div style="text-align: left; margin: 20px 40px;">
+                    <p class="fragment fade-up"><strong>Macroeconomic Environment:</strong></p>
+                    <ul style="font-size: 0.85em;">
+                        <li class="fragment">Interest rate stabilization expected Q2 2026</li>
+                        <li class="fragment">GDP growth forecast: 2.8% - 3.2%</li>
+                        <li class="fragment">Digital banking adoption accelerating</li>
+                    </ul>
+                    
+                    <p class="fragment fade-up" style="margin-top: 30px;"><strong>Our Positioning:</strong></p>
+                    <ul style="font-size: 0.85em;">
+                        <li class="fragment">Strong capital base for growth opportunities</li>
+                        <li class="fragment">Technology investments yielding efficiency gains</li>
+                        <li class="fragment">Diversified revenue streams reducing volatility</li>
+                    </ul>
+                </div>
+                <aside class="notes">
+                    We're well-positioned to capitalize on market recovery.
+                    Our digital investments are ahead of competitors.
+                </aside>
+            </section>
+
+            <!-- Closing Slide -->
+            <section data-background-gradient="linear-gradient(to bottom, #1e3a8a, #3b82f6)">
+                <h2>Thank You</h2>
+                <h3>Q4 2025: Strong Performance, Stronger Future</h3>
+                <div style="margin-top: 50px;">
+                    <p><strong>Contact Information:</strong></p>
+                    <p>Email: <a href="mailto:23f2003700@ds.study.iitm.ac.in">23f2003700@ds.study.iitm.ac.in</a></p>
+                </div>
+                <div style="margin-top: 50px; font-size: 0.8em;">
+                    <p><em>Questions & Discussion</em></p>
+                </div>
+                <aside class="notes">
+                    Open floor for questions. Be prepared to discuss:
+                    - Digital product growth strategy
+                    - Risk management in current market
+                    - Capital allocation priorities
+                </aside>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- RevealJS Core -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    
+    <!-- Plugins -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+
+    <!-- Initialize RevealJS -->
+    <script>
+        Reveal.initialize({
+            // Display settings
+            width: 1280,
+            height: 720,
+            margin: 0.04,
+            
+            // Navigation
+            controls: true,
+            progress: true,
+            center: true,
+            hash: true,
+            history: true,
+            
+            // Transitions
+            transition: 'slide',
+            transitionSpeed: 'default',
+            
+            // Plugins
+            plugins: [
+                RevealMarkdown,
+                RevealHighlight,
+                RevealNotes,
+                RevealMath.KaTeX
+            ],
+            
+            // Markdown settings
+            markdown: {
+                smartypants: true
+            }
+        });
+    </script>
+</body>
+</html>
